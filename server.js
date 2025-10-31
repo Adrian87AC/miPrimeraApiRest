@@ -6,7 +6,7 @@ const app = express();
 app.use(express.json());
 // Definir una ruta básica (endpoint) de prueba
 app.get("/", (req, res) => {
-res.send("Hola, soy Adrián Álvarez Cotta, ya es viernesyttytytytrytryt54654564rssdffd");
+res.send("Hola, soy Adrián Álvarez Cotta, ya es viernes");
 });
 
 app.get("/clientes",(req, res) =>{
@@ -39,9 +39,9 @@ app.get("/pedidos",(req, res) =>{
     res.send("Listado de pedidos");
 });
 
-//app.post("/productos",(req, res) =>{
-  //  res.send("Listado de productos");
-//});
+app.post("/productos",(req, res) =>{
+    res.send("Listado de productos");
+});
 app.post("/pedidos",(req, res) =>{
     res.send("Listado de pedidos, es una llamada por POST");
 });
@@ -54,12 +54,12 @@ app.post("/productos",(req, res) =>{
   const contenido = req.body;
   const otroNombre=req.query.otroNombre;
 
-    /*for (let index = 0; index < contenido; index++){
+    for (let index = 0; index < contenido; index++){
         const element = contenido[index];
         console.log(element);
     }
     console.log(contenido);
-*/
+
 
     res.send("Listado de productos, es una llamada POST" + otroNombre + " " + contenido.nombre);
 });
